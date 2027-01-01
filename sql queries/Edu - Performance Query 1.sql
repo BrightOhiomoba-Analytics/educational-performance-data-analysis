@@ -1,0 +1,2 @@
+CREATE DATABASE student_performance_db;
+USE student_performance_db;
