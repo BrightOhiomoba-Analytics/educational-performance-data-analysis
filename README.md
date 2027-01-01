@@ -54,5 +54,5 @@ This project demonstrates the use of SQL, Python, Power BI, and machine learning
 
 The interactive dashboard was developed using Power BI to explore patterns in student performance, engagement, attendance, and other influencing factors.
 
-![General Dashboard](images/General_Dashboard.png)
+![Student Performance Dashboard](images/student_performance_dashboard.png)
 
