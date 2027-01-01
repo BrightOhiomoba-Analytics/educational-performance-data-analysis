@@ -50,5 +50,7 @@ The dataset contains 480 records, absence is grouped into categories, and the mo
 
 This project demonstrates the use of SQL, Python, Power BI, and machine learning to investigate educational data and communicate findings that may support data-informed academic interventions.
 
-##
+## Dashboard Preview
+
+![Student Performance Dashboard](dashboard/General-Dashboard.png)
 
