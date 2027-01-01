@@ -52,5 +52,5 @@ This project demonstrates the use of SQL, Python, Power BI, and machine learning
 
 ## Dashboard Preview
 
-![Student Performance Dashboard](dashboard/General-Dashboard.png)
+![General Dashboard](dashboard/General-Dashboard.png)
 
